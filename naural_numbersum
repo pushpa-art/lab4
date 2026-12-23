@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main(){
+    int n,sum=0;
+    printf("enter a natural number to do sum");
+    scanf("%d",&n);
+
+    for(int i=1; i<=n; i++){
+        sum+=i; }
+        printf("sum of the nuber is %d", sum);
+
+    }
